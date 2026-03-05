@@ -4,23 +4,128 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="assets/img/gabIcon.svg" type="image/png">
-    <title>Gabs Portfolio</title>
+    <title>Gab's Portfolio</title>
     <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-<div class="section1">    
-    <div class="profilePicture"><img src="./assets/img/profile.svg" alt="profile picture"></div>
 
-    <H1>GABRIEL MALONZO</H1>
-    <h2>Web developer & photo editor </h2>
-</div>
-<div class="section2">
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#home" class="logo">GAB</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="section1">    
+    <div class="profilePicture">
+        <img src="./assets/img/profile.svg" alt="Gabriel Malonzo - Profile Picture">
+    </div>
+
+    <h1>GABRIEL MALONZO</h1>
+    <h2>Web Developer & Photo Editor</h2>
+    <p class="hero-tagline">Building beautiful digital experiences</p>
+    <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section2">
     <h1>ABOUT ME</h1>
-    <p>I graduated with a Bachelor of Science in Information Technology from Global Reciprocal College (2022–2026).   
-        <br>
-        <br>
- I enjoy creating simple web systems and editing photos. I am currently looking for opportunities where I can improve my skills and contribute to a team.</p>
-</div> 
+    <p>
+        I am a passionate <span class="highlight">Information Technology graduate</span> from Global Reciprocal College (Class of 2026). 
+        I specialize in creating simple yet elegant web systems and have a keen eye for photo editing. 
+        <br><br>
+        I'm currently seeking opportunities where I can <span class="highlight">grow my skills</span> and contribute meaningfully to a collaborative team. 
+        I believe in continuous learning and staying updated with the latest web technologies.
+    </p>
+    
+    <!-- Skills Section -->
+    <div class="skills">
+        <span class="skill-tag"><i class="fab fa-html5"></i> HTML5</span>
+        <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+        <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+        <span class="skill-tag"><i class="fab fa-react"></i> React</span>
+        <span class="skill-tag"><i class="fab fa-node-js"></i> Node.js</span>
+        <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
+        <span class="skill-tag"><i class="fas fa-palette"></i> Photo Editing</span>
+        <span class="skill-tag"><i class="fab fa-figma"></i> Figma</span>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="section3">
+    <h2>MY PROJECTS</h2>
+    
+    <!-- Web Development Projects -->
+    <div class="webProject">
+        <h3>Web Development Projects</h3>
+<img src="./assets/img/1.svg" alt="Web Project 1" class="project-img" onclick="openModal(this)">
+<img src="./assets/img/2.svg" alt="Web Project 2" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/3.svg" alt="Web Project 3" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/4.svg" alt="Web Project 4" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/5.svg" alt="Web Project 5" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/6.svg" alt="Web Project 6" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/7.svg" alt="Web Project 7" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/8.svg" alt="Web Project 8" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/9.svg" alt="Web Project 9" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/10.svg" alt="Web Project 10" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/11.svg" alt="Web Project 11" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/12.svg" alt="Web Project 12" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/13.svg" alt="Web Project 13" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/14.svg" alt="Web Project 14" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/15.svg" alt="Web Project 15" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/16.svg" alt="Web Project 16" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/17.svg" alt="Web Project 17" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/18.svg" alt="Web Project 18" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/19.svg" alt="Web Project 19" class="project-img" onclick="openModal(this)">
+    </div>
+    
+    <!-- Photo Editing Projects -->
+    <div class="imageProject">
+        <h3>Photo Editing & Design</h3>
+<img src="./assets/img/img1.svg" alt="Photo Edit 1" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/img2.svg" alt="Photo Edit 2" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/img3.svg" alt="Photo Edit 3" class="project-img" onclick="openModal(this)">
+        <img src="./assets/img/img4.svg" alt="Photo Edit 4" class="project-img" onclick="openModal(this)">
+    </div>
+</section>
+
+<!-- Modal -->
+<div id="imageModal" class="modal" onclick="closeModal(event)">
+    <span class="close-btn" onclick="closeModal(event)">&times;</span>
+    <img class="modal-content" id="modalImage">
+    <div id="caption"></div>
+</div>
+
+<!-- Contact Section -->
+<section id="contact" class="section2" style="min-height: 50vh;">
+    <h1>GET IN TOUCH</h1>
+    <p>
+        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
+        <br><br>
+        Feel free to reach out through social media or email!
+    </p>
+    <div class="social-links">
+        <a href="https://www.facebook.com/share/1DFDhWmt7W/" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://github.com/gabrielmalonzo" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://mail.google.com/mail/u/0/#inbox?compose=DmwnWtDsWGJGmQjBJXPTXZVnkbgQssSZDVsvNhskkCrNLBQGMBtglKCqwBjPNMwRqQVfVzfzbQwL" title="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2024 Gabriel Malonzo. All rights reserved.</p>
+</footer>
 
 <script src="./assets/js/script.js"></script>
 </body>
